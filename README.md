@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://x.com/ElCaneloVZLA"><img src="https://img.shields.io/badge/X-@ElCaneloVZLA-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @ElCaneloVZLA"/></a>
-  <a href="https://elcanelovzla.github.io/poker-advisor/"><img src="https://img.shields.io/badge/Live_Demo-Poker_Advisor_PWA-10b981?style=for-the-badge" alt="Live Demo"/></a>
+  <a href="https://elcanelovzla.github.io/btc-watcher/"><img src="https://img.shields.io/badge/Live_Demo-BTC_Watcher-f59e0b?style=for-the-badge" alt="BTC Watcher Live Demo"/></a>
+  <a href="https://elcanelovzla.github.io/poker-advisor/"><img src="https://img.shields.io/badge/Live_Demo-Poker_Advisor_PWA-10b981?style=for-the-badge" alt="Poker Advisor Live Demo"/></a>
   <img src="https://img.shields.io/badge/100%25_Open_Source-MIT-38bdf8?style=for-the-badge" alt="100% Open Source"/>
 </p>
 
@@ -15,11 +16,16 @@
 **AI Product Builder & Founder** desde Caracas, Venezuela.
 Diseño ideas y construyo mis propias herramientas y software de negocio usando IA como equipo de ingeniería — **todo 100% código abierto**.
 
-> *Turning business ideas into fast, local-first software with AI — building in public, 100% Open Source.*
+> *Turning business ideas into fast, local-first, mathematically transparent software with AI — building in public, 100% Open Source.*
 
 ---
 
-### 🚀 Proyecto Destacado (Open Source · MIT)
+### 🚀 Proyectos Destacados (Open Source · MIT)
+
+#### ₿ [`btc-watcher`](https://github.com/ElCaneloVZLA/btc-watcher) — Motor Cuantitativo & On-Chain de Riesgo de Bitcoin (Cero Retrofitting)
+- **4 Pilares Causales (`0–100`):** Power Law OLS expansivo + 7 Bandas Rainbow, NUPL on-chain, Momentum (`STH Realized Price / MM200`) y Espiral de Halving (210k bloques) — cero sesgo de futuro.
+- **Simulador de Backtest Causal:** compara `BTC Watcher` vs. `DCA Fijo` bajo el mismo presupuesto mensual con reserva de efectivo, ROI, BTC acumulado y drawdown máximo.
+- **Dashboard Vivo + PWA (`ES/EN`):** auto-actualizado todos los días en GitHub Pages (`$0` servidor), con botón para exportar **Tarjeta PNG para X** → **[Ver dashboard en vivo](https://elcanelovzla.github.io/btc-watcher/)**
 
 #### ♠️ [`poker-advisor`](https://github.com/ElCaneloVZLA/poker-advisor) — Motor Local de Estudio de Póker (`< 50 ms`, cero LLMs, cero RTA)
 - **Motor de 3 Capas:** Teoría GTO (`α`, `MDF`, bloqueadores) + Inferencia Bayesiana Beta-Binomial + Desviación Explotativa calibrada (`Δ`).
@@ -31,7 +37,7 @@ Diseño ideas y construyo mis propias herramientas y software de negocio usando 
 
 ### 🛠️ Cómo construyo
 
-`Python` · `FastAPI` · `SQLite` · `JavaScript (Offline PWA)` · `Game Theory / Bayesian Math` · `AI-Assisted Engineering`
+`Python` · `FastAPI` · `SQLite` · `JavaScript (PWA / Canvas)` · `Quantitative Finance & On-Chain` · `Game Theory / Bayesian Math` · `AI-Assisted Engineering`
 
 ---
 
