@@ -1,0 +1,9 @@
+# Private notes & unpublished local drafts (never commit)
+private/
+.env
+.env.*
+*.db
+*.sqlite*
+*.bak
+.DS_Store
+Thumbs.db
