@@ -23,9 +23,9 @@ Diseño ideas y construyo mis propias herramientas y software de negocio usando 
 ### 🚀 Proyectos Destacados (Open Source · MIT)
 
 #### ₿ [`btc-watcher`](https://github.com/ElCaneloVZLA/btc-watcher) — Motor Cuantitativo & On-Chain de Riesgo de Bitcoin (Cero Retrofitting)
-- **4 Pilares Causales (`0–100`):** Power Law OLS expansivo + 7 Bandas Rainbow, NUPL on-chain, Momentum (`STH Realized Price / MM200`) y Espiral de Halving (210k bloques) — cero sesgo de futuro.
-- **Simulador de Backtest Causal:** compara `BTC Watcher` vs. `DCA Fijo` bajo el mismo presupuesto mensual con reserva de efectivo, ROI, BTC acumulado y drawdown máximo.
-- **Dashboard Vivo + PWA (`ES/EN`):** auto-actualizado todos los días en GitHub Pages (`$0` servidor), con botón para exportar **Tarjeta PNG para X** → **[Ver dashboard en vivo](https://elcanelovzla.github.io/btc-watcher/)**
+- **4 Pilares Causales (`0–100`):** Valor a largo plazo (Power Law OLS expansivo), Ganancias en red (NUPL), Tendencia reciente (`MM200 / STH`) y Ciclo de Halving (210k bloques) — cero sesgo de futuro.
+- **Asesor Sincronizado + Bitácora Privada DCA:** dos modos sincronizados con tu fecha de compra DCA (`Capital hoy` + `DCA mensual`), bitácora personal 100% local con precio histórico automático, edición/reordenado y P&L en vivo.
+- **UI Minimalista (`Satoshi`) + Arranque `< 0.2 s` + PWA (`ES/EN`):** auto-actualizado todos los días en GitHub Pages (`$0` servidor), Bluepaper imprimible y **Tarjeta PNG para X** → **[Ver dashboard en vivo](https://elcanelovzla.github.io/btc-watcher/)**
 
 #### ♠️ [`poker-advisor`](https://github.com/ElCaneloVZLA/poker-advisor) — Motor Local de Estudio de Póker (`< 50 ms`, cero LLMs, cero RTA)
 - **Motor de 3 Capas:** Teoría GTO (`α`, `MDF`, bloqueadores) + Inferencia Bayesiana Beta-Binomial + Desviación Explotativa calibrada (`Δ`).
