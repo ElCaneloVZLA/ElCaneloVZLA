@@ -27,11 +27,11 @@ Diseño ideas y construyo mis propias herramientas y software de negocio usando 
 - **Asesor Sincronizado + Bitácora Privada DCA:** dos modos sincronizados con tu fecha de compra DCA (`Capital hoy` + `DCA mensual`), bitácora personal 100% local con precio histórico automático, edición/reordenado y P&L en vivo.
 - **UI Minimalista (`Satoshi`) + Arranque `< 0.2 s` + PWA (`ES/EN`):** auto-actualizado todos los días en GitHub Pages (`$0` servidor), Bluepaper imprimible y **Tarjeta PNG para X** → **[Ver dashboard en vivo](https://elcanelovzla.github.io/btc-watcher/)**
 
-#### ♠️ [`poker-advisor`](https://github.com/ElCaneloVZLA/poker-advisor) — Motor Local de Estudio de Póker (`< 50 ms`, cero LLMs, cero RTA)
-- **Motor de 3 Capas:** Teoría GTO (`α`, `MDF`, bloqueadores) + Inferencia Bayesiana Beta-Binomial + Desviación Explotativa calibrada (`Δ`).
+#### ♠️ [`poker-advisor`](https://github.com/ElCaneloVZLA/poker-advisor) — Motor Local de Estudio y Entrenamiento de Póker (`< 50 ms`, cero LLMs, cero RTA)
+- **Motor de 3 Capas + Auditor de Coherencia:** Teoría GTO (`α`, `MDF`, bloqueadores) + Inferencia Bayesiana Beta-Binomial + Desviación Explotativa (`Δ`), auditor automático de 7 puntos y explicador de outs exactos (incl. outs sucios).
 - **Solver Nash de River (`CFR+`) en Python puro:** remoción exacta de 52 cartas en `O(N)`, `~0.06%` explotabilidad Nash en `~150 ms` (sin NumPy ni C++).
-- **Auditoría post-sesión en SQLite:** contabilidad exacta al centavo + Radiografía de fugas, comisiones y stack/SPR.
-- **PWA Offline para iPhone:** funciona en modo avión en `~4 ms` → **[Probar demo en vivo](https://elcanelovzla.github.io/poker-advisor/)**
+- **Gimnasio Offline (`🎮 Entrenar`) + Auditoría SQLite:** 5 modos de práctica (incluyendo tus fugas reales), cinturones de dominio, contabilidad exacta al centavo y Radiografía de fugas.
+- **Modo Claro + PWA Offline para iPhone (`TAG v19`):** funciona en modo avión en `~4 ms` → **[Probar demo en vivo](https://elcanelovzla.github.io/poker-advisor/)**
 
 ---
 
