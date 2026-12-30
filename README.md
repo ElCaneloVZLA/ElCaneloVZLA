@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./banner.jpg" alt="ElCaneloVZLA — AI Product Builder · 100% Open Source" width="100%" />
+  <img src="./banner.jpg" alt="ElCaneloVZLA — AI Product Builder · Source-Available Software" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://x.com/ElCaneloVZLA"><img src="https://img.shields.io/badge/X-@ElCaneloVZLA-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @ElCaneloVZLA"/></a>
   <a href="https://elcanelovzla.github.io/btc-watcher/"><img src="https://img.shields.io/badge/Live_Demo-BTC_Watcher-f59e0b?style=for-the-badge" alt="BTC Watcher Live Demo"/></a>
   <a href="https://elcanelovzla.github.io/poker-advisor/"><img src="https://img.shields.io/badge/Live_Demo-Poker_Advisor_PWA-10b981?style=for-the-badge" alt="Poker Advisor Live Demo"/></a>
-  <img src="https://img.shields.io/badge/100%25_Open_Source-MIT-38bdf8?style=for-the-badge" alt="100% Open Source"/>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/Source_Available-PolyForm_Shield_1.0.0-38bdf8?style=for-the-badge" alt="PolyForm Shield 1.0.0"/></a>
 </p>
 
 ---
@@ -14,13 +14,13 @@
 ### 🐻‍❄️ Sobre mí / About Me
 
 **AI Product Builder & Founder** desde Caracas, Venezuela.
-Diseño ideas y construyo mis propias herramientas y software de negocio usando IA como equipo de ingeniería — **todo 100% código abierto**.
+Diseño ideas y construyo mis propias herramientas y software de negocio usando IA como equipo de ingeniería — **todo con código 100% visible y auditable**.
 
-> *Turning business ideas into fast, local-first, mathematically transparent software with AI — building in public, 100% Open Source.*
+> *Turning business ideas into fast, local-first, mathematically transparent software with AI — building in public, 100% auditable source-available code.*
 
 ---
 
-### 🚀 Proyectos Destacados (Open Source · MIT)
+### 🚀 Proyectos Destacados (Source-Available · PolyForm Shield 1.0.0)
 
 #### ₿ [`btc-watcher`](https://github.com/ElCaneloVZLA/btc-watcher) — Motor Cuantitativo & On-Chain de Riesgo de Bitcoin (Cero Retrofitting)
 - **4 Pilares Causales (`0–100`):** Valor a largo plazo (Power Law OLS expansivo), Ganancias en red (NUPL), Tendencia reciente (`MM200 / STH`) y Ciclo de Halving (210k bloques) — cero sesgo de futuro.
@@ -38,6 +38,14 @@ Diseño ideas y construyo mis propias herramientas y software de negocio usando 
 ### 🛠️ Cómo construyo
 
 `Python` · `FastAPI` · `SQLite` · `JavaScript (PWA / Canvas)` · `Quantitative Finance & On-Chain` · `Game Theory / Bayesian Math` · `AI-Assisted Engineering`
+
+---
+
+### 🛡️ Licencia y Protección de Creaciones / Legal Shield
+
+Todas mis creaciones públicas en GitHub se distribuyen bajo **[PolyForm Shield License 1.0.0](./LICENSE)** (ver también **[NOTICE](./NOTICE)**):
+- **ES:** Código 100% público, auditable y gratuito para estudiar, verificar fórmulas y ejecutar de forma personal o en proyectos no competidores. **Queda estrictamente prohibido copiar, publicar o extraer sus archivos, rangos, fórmulas, parámetros o datos para construir, ofrecer (incluso gratis) o entrenar un producto, servicio o modelo competidor.** Desarrollo 100% independiente (*clean-room*): cero archivos ni rangos copiados de software comercial cerrado de terceros.
+- **EN:** 100% source-available, auditable, and free to inspect, study, and run for personal or non-competing use. **Copying, publishing, or extracting files, ranges, formulas, calibration parameters, or datasets to build, distribute (even free of charge), or train a competing product, service, or AI/ML model is strictly prohibited.** 100% clean-room engineered (zero proprietary third-party files).
 
 ---
 
