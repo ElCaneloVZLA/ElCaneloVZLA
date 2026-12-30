@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="ElCaneloVZLA — AI Product Builder · Source-Available Software" width="100%" />
+  <img src="./banner.jpg" alt="ElCaneloVZLA — AI Product Builder · PolyForm Shield" width="100%" />
 </p>
 
 <p align="center">
