@@ -23,15 +23,14 @@ Diseño ideas y construyo mis propias herramientas y software de negocio usando 
 ### 🚀 Proyectos Destacados (Source-Available · PolyForm Shield 1.0.0)
 
 #### ₿ [`btc-watcher`](https://github.com/ElCaneloVZLA/btc-watcher) — Motor Cuantitativo & On-Chain de Riesgo de Bitcoin (Cero Retrofitting)
-- **4 Pilares Causales (`0–100`):** Valor a largo plazo (Power Law OLS expansivo), Ganancias en red (NUPL), Tendencia reciente (`MM200 / STH`) y Ciclo de Halving (210k bloques) — cero sesgo de futuro.
+- **4 Pilares Causales (`0–100`):** Valor a largo plazo (Power Law OLS expansivo), Ganancias en red (NUPL), Tendencia reciente (`MM200 / STH`) y Ciclo de Halving (210k bloques) — cero sesgo de futuro (`43/43` pruebas).
 - **Asesor Sincronizado + Bitácora Privada DCA:** dos modos sincronizados con tu fecha de compra DCA (`Capital hoy` + `DCA mensual`), bitácora personal 100% local con precio histórico automático, edición/reordenado y P&L en vivo.
-- **UI Minimalista (`Satoshi`) + Arranque `< 0.2 s` + PWA (`ES/EN`):** auto-actualizado todos los días en GitHub Pages (`$0` servidor), Bluepaper imprimible y **Tarjeta PNG para X** → **[Ver dashboard en vivo](https://elcanelovzla.github.io/btc-watcher/)**
+- **UI Minimalista (`Satoshi`) + Lanzador Silencioso + PWA (`ES/EN`):** arranque `< 0.2 s` sin consolas negras en Windows, auto-actualizado todos los días en GitHub Pages (`$0` servidor), Bluepaper imprimible y **Tarjeta PNG para X** → **[Ver dashboard en vivo](https://elcanelovzla.github.io/btc-watcher/)**
 
-#### ♠️ [`poker-advisor`](https://github.com/ElCaneloVZLA/poker-advisor) — Motor Local de Estudio y Entrenamiento de Póker (`< 50 ms`, cero LLMs, cero RTA)
-- **Motor de 3 Capas + 4 Perfiles (Rake 5%, `< 50 ms`):** Teoría GTO (`α`, `MDF`, bloqueadores) + Inferencia Bayesiana Beta-Binomial + 4 perfiles de rival (`Normal`, `Pagador`, `Cerrado`, `Maníaco`) con confianza ajustable, auditor de coherencia de 7 puntos, `Plan B` precalculado y explicador de outs exactos.
-- **Solver Nash de River (`CFR+`) + Node Locking (Python y JS puro):** remoción exacta de 52 cartas en `O(N)`, comparativa EV de 4 tamaños (`33%–150%`) y `~0.06%` explotabilidad Nash en `~50–150 ms` (sin NumPy ni C++).
-- **Auditoría `.txt` Offline, Radar de Rivales y Gimnasio (6 modos):** fusión acumulativa `.txt` en el celular y PC (`SQLite`), contraste de sesiones, clasificación automática de rivales repetidos y práctica de tus fugas reales + *Lectura de Rivales*.
-- **Obsidian Champagne + PWA Offline para iPhone (`v26` · `25/25` pruebas):** flujo rápido en 2 etapas, selector anti-error (`Número → Palo`), medidor de probabilidades en español claro y dictado de manos por voz en español (`🎙️ Voz`, 100% local offline) → **[Probar demo en vivo](https://elcanelovzla.github.io/poker-advisor/)**
+#### ♠️ [`poker-advisor`](https://github.com/ElCaneloVZLA/poker-advisor) — Motor Local de Estudio y Entrenamiento de Póker (`< 80 ms`, cero LLMs, cero RTA)
+- **Motor de 3 Capas + Solver de Subjuegos Turn/River (`CFR+`, `< 80 ms`):** Teoría GTO (`α`, `MDF`, bloqueadores) + Inferencia Bayesiana Beta-Binomial + 4 perfiles de rival (`Normal`, `Pagador`, `Cerrado`, `Maníaco`, rake 5%) con **Node Locking**, escudo multiway, detector de cartas peligrosas, `Plan B` precalculado y comparativa `$` EV (`33%–150%` y All-in) en Python y JS puro (sin NumPy ni C++).
+- **Auto-guardado y Evaluación en `$` (`💰 Mi Evaluación`) + Emparejado GGPoker en 1 clic:** separa tus resultados en `Ganado bien jugado`, `Perdido por errores míos` vs. mala suerte limpia, `Ahorrado por retirarme a tiempo` y `Oportunidades sin cobrar`, con fusión acumulativa `.txt` offline en PC (`SQLite`) y iPhone, Radar de Rivales y Gimnasio de 6 modos.
+- **Voz Local Sin Clics + `📌 Fijar arriba` + PWA Offline (`v35` · `34/34` pruebas):** dictado natural de mesas en español 100% offline en PC (`Pasar ratón` sin clic, `Manos libres` con pausa por voz `"silencio"`, y `Mantén 0`), botón `📌 Fijar arriba` y diseño **Obsidian Champagne** en PC y iPhone → **[Probar demo en vivo](https://elcanelovzla.github.io/poker-advisor/)**
 
 ---
 
